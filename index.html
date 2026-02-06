@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>B.Tech Student Details</title>
+
+<style>
+/* 🔵 Animated Gradient Background */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(-45deg, #36d1dc, #5b86e5, #ff758c, #43cea2);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 🧾 Card Animation */
+.card {
+    background: #ffffff;
+    width: 380px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    animation: slideUp 1s ease forwards;
+    transform: translateY(50px);
+    opacity: 0;
+}
+
+@keyframes slideUp {
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.card h2 {
+    text-align: center;
+    color: #1e3c72;
+    margin-bottom: 20px;
+}
+
+/* 🏷 Labels */
+label {
+    font-size: 14px;
+    margin-top: 12px;
+    display: block;
+    color: #444;
+}
+
+/* ✏ Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* ✨ Glow Effect */
+input:focus, select:focus {
+    outline: none;
+    border-color: #36d1dc;
+    box-shadow: 0 0 8px rgba(54, 209, 220, 0.6);
+}
+
+/* 🔘 Button Animation */
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #2a5298, #1e3c72);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>B.Tech Student Details</h2>
+
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Enter your full name">
+
+    <label>Date of Birth</label>
+    <input type="date" id="dob">
+
+    <label>Roll Number</label>
+    <input type="text" id="roll" placeholder="Enter roll number">
+
+    <label>Father Name</label>
+    <input type="text" id="father" placeholder="Enter father name">
+
+    <label>Branch</label>
+    <select id="branch">
+        <option>-- Select Branch --</option>
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>EEE</option>
+        <option>MECH</option>
+        <option>CIVIL</option>
+    </select>
+
+    <button onclick="saveDetails()">Save Details</button>
+</div>
+
+<script>
+function saveDetails() {
+    alert("🎉 Student details saved successfully!");
+}
+</script>
+
+</body>
+</html>
